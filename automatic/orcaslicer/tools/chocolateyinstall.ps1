@@ -6,8 +6,8 @@ $programs = "$env:ProgramData\Microsoft\Windows\Start Menu\Programs\"
 $shortcutFilePath = Join-Path $programs $linkName
 $targetPath   = Join-Path $toolsDir $fileName
 
-$url                   = 'https://github.com/OrcaSlicer/OrcaSlicer/releases/download/v2.5.2/OrcaSlicer_Windows_V2.5.2_x64_portable.zip'
-$checksum              = '730892ef174b0197e896234b8ade9df184966d2bec80cc83c8522715a25df54f'
+$url                   = 'https://github.com/OrcaSlicer/OrcaSlicer/releases/download/v2.5.3/OrcaSlicer_Windows_V2.5.3_x64_portable.zip'
+$checksum              = 'b584b648c650e317fa506490317a57f38d1cf9b71d94656c717ce8ed395ea5e2'
 $ChecksumType          = 'sha256'
 
 #Based on Custom
