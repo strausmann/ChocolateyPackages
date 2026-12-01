@@ -1,8 +1,8 @@
 ﻿$ErrorActionPreference = 'Stop'
 
 # --- Source / package info ---
-$url          = 'https://public-cdn.bblmw.com/upgrade/cyber-brick/updates/Release_win32_x64/versions/0.6.2/cyber-brick-v0.6.2-win32-x64.exe'
-$checksum     = '810ff9b9b19707ecaed487344e7adc98a813f7f843c887ee6951e72a10f6bd9435223ff416bbadb673a7395264038a9db72c4053577a742b30ac44706be609eb'
+$url          = 'https://public-cdn.bblmw.com/upgrade/cyber-brick/updates/Release_win32_x64/versions/0.7.0/cyber-brick-v0.7.0-win32-x64.exe'
+$checksum     = '46ee03d04de638543565e031ca7b646446419987d8753cb285cabf4cc0af3880b2f88d39cf81d61b48b29b4d1cb44cd849b92390ab7d777b06b13d4d624d1566'
 $checksumType = 'sha512'
 
 # --- Target paths (per-user installation observed) ---
