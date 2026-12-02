@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url                   = 'https://public-cdn.bblmw.com/general_pkg/prod/setup/20261103_152935_990/Bambu_Suite_Public_Win_01.06.00.00.exe'
-$checksum              = '987bc405212f58ecb12566cabc83d4048656e2a0bf27e84e411f25a8155fa8b7'
+$url                   = 'https://public-cdn.bblmw.com/general_pkg/prod/setup/20261124_164213_20/Bambu_Suite_Public_Win_01.06.01.00.exe'
+$checksum              = '5a573033168f10b27b6ece56dfe0c5fc336a79aa491ca075fb70b21bbf35014c'
 $ChecksumType          = 'sha256'
 
 $packageArgs = @{
