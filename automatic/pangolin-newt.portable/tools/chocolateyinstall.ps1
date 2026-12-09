@@ -1,8 +1,8 @@
 ﻿$ErrorActionPreference = 'Stop';
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
-$url64      = 'https://github.com/fosrl/newt/releases/download/1.22.0/newt_windows_amd64.exe'
-$checksum64 = '8be09258077c5b25659b9e1443ab9815f1cc8246404c4b65e1fad63acbc05177'
+$url64      = 'https://github.com/fosrl/newt/releases/download/1.22.1/newt_windows_amd64.exe'
+$checksum64 = '75be37710ddb826707f048f7b1e8c10872d3242d92ed47d0e6ffbbcbc056f13a'
 
 $exe = Join-Path $toolsDir 'newt.exe'
 $packageArgs = @{
