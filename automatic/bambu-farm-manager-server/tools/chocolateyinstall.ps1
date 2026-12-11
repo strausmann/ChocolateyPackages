@@ -1,8 +1,8 @@
 ﻿$ErrorActionPreference = 'Stop'
 
 # --- Source / package info ---
-$url64          = 'https://public-cdn.bblmw.com/upgrade/farm-manager/Bambu_Farm_Manager_Server_win-v03.02.00.00-20261106180019.exe'
-$Checksum64     = 'b7c8127c70fbbd76e21d1baad6bcb959a7ba99544ec206f3a54ade46f8361fdf'
+$url64          = 'https://public-cdn.bblmw.com/upgrade/farm-manager/Bambu_Farm_Manager_Server_win-v03.03.00.00-20261201143233.exe'
+$Checksum64     = 'd5e060774bd877028400831e119ab0db4bcbb54e539dcc1135268fd1e58e2084'
 $ChecksumType64 = 'sha256'
 
 # --- Target paths (per-user installation observed) ---
