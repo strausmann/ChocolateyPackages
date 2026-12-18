@@ -1,8 +1,8 @@
 ﻿$ErrorActionPreference = 'Stop';
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
-$url64      = 'https://github.com/Infisical/cli/releases/download/v0.46.1/cli_0.46.1_windows_amd64.zip'
-$checksum64 = '0ea55c16441870237f6a1395c859faf6fabe90e9e30ac34c1f769db802152967'
+$url64      = 'https://github.com/Infisical/cli/releases/download/v0.46.2/cli_0.46.2_windows_amd64.zip'
+$checksum64 = '1e7ad32cf0a881381b6d8bd51ef9fd2e65a28bc1fad365cc36e2bb8ea5c73029'
 
 # Upstream liefert fuer Windows ein Portable-Binary im Zip (infisical.exe) - keinen nativen Installer.
 # Install-ChocolateyZipPackage entpackt nach $toolsDir; Chocolatey legt automatisch einen 'infisical'-Shim
