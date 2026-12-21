@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$url64                 = 'https://public-cdn.bblmw.com/upgrade/bambu-connect/updates/versions/2.6.0-beta.0/bambu-connect-v2.6.0-beta.0-win32-x64.exe'
-$checksum64            = '5b5a1b815e85b04182cac86ea0b7f7db585bafdf873d514633305fb3a93466f9'
+$url64                 = 'https://public-cdn.bblmw.com/upgrade/bambu-connect/updates/versions/2.7.1-beta.12/bambu-connect-v2.7.1-beta.12-win32-x64.exe'
+$checksum64            = '9738b1412ea7f66141dd0e0933f104415ca23365d767e467ab9e22a4e010ce7e'
 $checksumType64        = 'sha256'
 
 $packageArgs = @{
