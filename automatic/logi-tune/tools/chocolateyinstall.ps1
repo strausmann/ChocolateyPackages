@@ -2,7 +2,7 @@
 $toolsDir     		   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
 $url                   = 'https://software.vc.logitech.com/downloads/tune/LogiTuneInstall.exe'
-$checksum              = '1F6C458558D174F8EEE40507255DFB49AF2E3BC3F0811A421B614282CBAA2BA1'
+$checksum              = 'BF0514EE3B6B2FEE87765EF55D1EC8AC46333EE73B194EF2D2CC445E4ADE4679'
 $checksumType          = 'sha256'
 
 #Based on Custom
