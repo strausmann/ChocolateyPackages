@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop';
 
-$url64      = 'https://github.com/fosrl/cli/releases/download/0.24.3/pangolin-cli_windows_installer.msi'
-$checksum64 = '327323f3d33dc28bac9aa29767f7ccf98fae2dd09c4402c3e16d0fdb7fdfa7fc'
+$url64      = 'https://github.com/fosrl/cli/releases/download/0.25.0/pangolin-cli_windows_installer.msi'
+$checksum64 = '84f73210f62522b2412fdb97642a0f5f380ce73c5e426141064db221ad37266a'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
